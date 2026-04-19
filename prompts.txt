@@ -1,0 +1,408 @@
+I have to test this one : https://aistudio.google.com/apps
+
+https://www.youtube.com/watch?v=KIsuIj-Ll3k&t=434s
+
+
+1 - nano banana first fram : https://labs.google/fx/tools/flow
+
+Create a high-quality cinematic hero image using the uploaded car photo.
+
+Place the car as the main subject, slightly angled (3/4 view), positioned slightly off-center (rule of thirds) to create a dynamic composition.
+
+Use realistic lighting with a premium commercial look:
+- soft directional light from one side
+- subtle reflections on the car body
+- realistic shadows under the car
+
+Enhance the car to look clean, polished, and premium while keeping all original details accurate (shape, color, brand).
+
+STYLE:
+- Modern luxury car advertisement
+- Cinematic look (like high-end car commercials)
+- Slight depth of field (background slightly blurred)
+- Clean and professional
+- Subtle contrast and color grading (cool tones or sunset tones)
+
+BACKGROUND:
+Choose one:
+- Minimal urban environment (clean street, modern buildings)
+OR
+- Desert road (for Moroccan vibe)
+OR
+- Studio background with soft gradient
+
+Keep the background simple and not distracting.
+
+FRAMING:
+- Wide horizontal frame (16:9)
+- Leave empty space on one side for text (important for website hero section)
+- Car should not touch edges
+- Balanced composition for animation later
+
+OUTPUT:
+- High-resolution image
+- Sharp focus on the car
+- Realistic shadows and reflections
+- Cinematic and premium look
+- Suitable for website hero section animation
+
+
+
+
+
+------------------------------------------
+------------------------------------------
+-----------------------------------------
+
+
+
+2 - Nano banana last fram : https://labs.google/fx/tools/flow
+
+Using the uploaded car image, generate the final frame of a cinematic car animation.
+
+IMPORTANT:
+- Keep the EXACT same car (no redesign, no color change, no shape modification)
+- The car must remain identical to the uploaded image
+- Keep all details sharp and realistic
+
+CAR POSITION:
+- Car placed in the center or slightly off-center (hero composition)
+- Slight forward angle (3/4 view) for a powerful and dynamic look
+- Car must be fully visible and not cropped
+- Maintain clean silhouette
+
+DYNAMIC ENVIRONMENT BURST:
+- Surround the car with dynamic elements representing motion and travel:
+  - dust particles and sand (if desert theme)
+  - light streaks or motion trails
+  - small debris (road particles)
+- Elements should feel like an outward explosion from behind the car
+- Everything frozen mid-air like high-speed photography (sharp, no blur)
+
+ENERGY EFFECT:
+- Add a dynamic dust or smoke burst wrapping partially around the car (especially behind wheels)
+- Create a sense of speed and power (like the car just accelerated fast)
+- Keep the car clearly visible (no obstruction)
+
+STYLE:
+- Cinematic car commercial look
+- High contrast lighting with strong highlights on car edges
+- Realistic reflections on the car body
+- Dramatic but clean composition (premium feel)
+
+BACKGROUND:
+Choose one consistent theme:
+- Desert road with dust explosion (recommended 🔥)
+OR
+- Night city with light streaks
+OR
+- Minimal studio dark background
+
+Keep it simple and not distracting.
+
+FRAMING:
+- Wide 16:9 format
+- Leave some negative space for potential text overlay
+- Balanced composition for website hero animation
+
+OUTPUT:
+- High-resolution final frame
+- Sharp, high-energy composition
+- Realistic lighting and effects
+- Car must remain identical to the uploaded image
+- Suitable for animation ending frame
+
+
+
+------------------------------------------
+------------------------------------------
+-----------------------------------------s
+
+
+3 - goole frame veo : https://labs.google/flow/about
+
+Create a cinematic animation transitioning from the provided first frame to the provided final frame using the same car.
+
+IMPORTANT:
+- The car must remain EXACTLY the same throughout the animation
+- No redesign, no color change, no distortion
+- Maintain consistent lighting and proportions
+
+START (FIRST FRAME):
+- Calm, clean cinematic scene
+- Car is stationary or slightly angled (hero pose)
+- Minimal environment activity
+
+TRANSITION (MOTION BUILD-UP):
+- Slowly introduce movement:
+  - subtle camera push-in (or slight zoom)
+  - light reflections moving across the car surface
+- Gradually add environmental effects:
+  - dust particles (for desert theme)
+  - light streaks or reflections (for city theme)
+
+ACCELERATION PHASE:
+- Simulate the car gaining power (without moving position too much)
+- Increase intensity of:
+  - dust/smoke from behind the wheels
+  - particles flowing outward
+- Add dynamic lighting changes (slight flickers, highlights)
+
+FINAL BUILD-UP:
+- Elements (dust, particles, light streaks) increase progressively
+- Create a sense of energy explosion forming behind and around the car
+- Everything remains sharp and controlled (no chaos)
+
+END (FINAL FRAME):
+- Full dynamic burst:
+  - dust explosion / particles surrounding the car
+  - cinematic high-impact composition
+- Car remains clearly visible and unobstructed
+- Match exactly the provided final frame
+
+STYLE:
+- Premium car commercial (BMW / Mercedes style)
+- Cinematic lighting and contrast
+- Smooth, realistic motion (no jitter, no morphing)
+
+CAMERA:
+- Subtle forward movement or parallax effect
+- No aggressive camera shake
+- Keep focus on the car at all times
+
+BACKGROUND:
+- Consistent environment (desert road OR modern city)
+- No sudden changes in scene
+
+OUTPUT:
+- Smooth, high-quality animation
+- Duration: 3–5 seconds
+- Loop-friendly if possible
+- High resolution
+- Suitable for website hero background
+
+
+
+
+
+------------------------------------------
+------------------------------------------
+-----------------------------------------
+
+
+
+4 : generate a gif from video  https://ezgif.com/
+
+and then split it to multiple images
+
+
+
+
+------------------------------------------
+------------------------------------------
+-----------------------------------------
+
+
+5 - firbase studio prompt : 
+
+
+
+FIREBASE
+
+Design a premium, single-page parallax website for a car rental company.
+
+The user must be able to change:
+
+Car name (e.g. "Range Rover Sport")
+Short tagline (e.g. "Drive Luxury")
+Car description (1–3 sentences)
+Theme color (brand accent)
+Dark or light mode
+Multiple WebP background animation sequences (one sequence per car)
+
+--------------------------------------------------
+
+HERO LAYOUT & VISUAL STYLE
+
+Create a full-screen cinematic hero section:
+
+BACKGROUND:
+- Use a WebP image sequence (generated from AI video)
+- The sequence fills the entire screen
+- As the user scrolls:
+  - scrolling down → animation plays forward
+  - scrolling up → animation reverses
+- Smooth, cinematic, high-end feel (like luxury car ads)
+
+OVERLAY TEXT BLOCK (LEFT SIDE):
+- Large bold uppercase car name
+- Smaller tagline under it
+- Short description paragraph
+- Two CTA buttons:
+  - "RENT NOW" (primary)
+  - "VIEW DETAILS" (secondary)
+- Clean spacing and modern typography
+- Text sits on top of the animated background
+
+CENTER AREA:
+- Keep clean and empty
+- Let the animation (car + motion effects) be the focus
+
+RIGHT SIDE NAVIGATION:
+- Large vertical number showing current car index (01, 02, 03...)
+- Vertical navigation:
+  - "PREV" (previous car)
+  - divider line
+  - "NEXT" (next car)
+- Clicking switches car variant
+
+BOTTOM CENTER:
+- Minimal social icons (Instagram, Facebook, etc.)
+- Clean and subtle
+
+--------------------------------------------------
+
+THEME & MODE
+
+- Default: Dark cinematic mode
+- Dark:
+  - deep black / dark gradient
+  - white text
+- Light:
+  - soft light background
+  - dark text
+
+Theme color applies to:
+- buttons
+- highlights
+- active states
+
+--------------------------------------------------
+
+SCROLL ANIMATION BEHAVIOR
+
+- Map scroll position to WebP frame index
+- Smooth interpolation between frames
+- Avoid lag or stutter
+- Animation must feel responsive and premium
+
+--------------------------------------------------
+
+CAR VARIANTS SYSTEM
+
+Support multiple cars, each with:
+
+- Car name
+- Tagline
+- Description
+- Theme color
+- Mode (optional)
+- WebP sequence (array of frames or path)
+- Frame count
+
+On PREV/NEXT:
+- Update text (with fade animation)
+- Update theme color
+- Switch WebP sequence
+- Update index number
+
+--------------------------------------------------
+
+LOADING EXPERIENCE
+
+Because of WebP sequences:
+
+- Show full-screen loader before hero:
+  - company name/logo
+  - loading bar (progress based on frames loaded)
+  - percentage text (e.g. "Loading 65%")
+
+- Only show hero after preload completes
+
+- When switching cars:
+  - show small loading indicator near navigation
+
+--------------------------------------------------
+
+NAVIGATION BAR
+
+Sticky navbar:
+
+- Left: company logo/name
+- Right: links:
+  - Home
+  - Fleet
+  - About
+  - Reviews
+  - Contact
+
+- Smooth scroll between sections
+- Active section indicator
+- Include dark/light toggle
+
+--------------------------------------------------
+
+SECTIONS BELOW HERO
+
+1. Fleet / Cars
+- Cards showing available cars
+
+2. Why Choose Us
+- Benefits (price, service, comfort)
+
+3. Reviews
+- Testimonials
+
+4. FAQ
+- Accordion
+
+5. Final CTA
+- Strong headline + rent button
+
+--------------------------------------------------
+
+FOOTER
+
+- Logo
+- Links (About, Contact, Terms)
+- Social icons
+- Copyright
+
+--------------------------------------------------
+
+COMPANY INFO
+
+Company Name: Atlas Drive
+Company Description: Premium car rental service offering luxury and comfort for every journey.
+Website Theme: Dark Mode Preferred
+Theme Color: Orange (#ff6a00)
+
+--------------------------------------------------
+
+CAR VARIANTS
+
+Car 1:
+Name: Range Rover Sport
+Tagline: Drive Luxury
+Description: Experience unmatched comfort and power with our premium SUV.
+WebP Sequence Path URL: https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/renting_card/frame_000_delay-0.041s.webp
+Frame Count: 192
+
+Car 2:
+Name: Mercedes C-Class
+Tagline: Elegant Performance
+Description: Smooth driving with a perfect blend of style and innovation.
+WebP Sequence Path URL: https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/reting_cars_v2/frame_000_delay-0.041s.png
+Frame Count: 192
+
+
+--------------------------------------------------
+
+IN SHORT:
+
+Generate a cinematic car rental website where:
+- The hero background is a scroll-controlled WebP animation
+- The car appears through a cinematic motion sequence
+- The layout is clean and premium
+- Users can switch between cars using PREV/NEXT
+- All content is customizable
